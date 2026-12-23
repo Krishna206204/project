@@ -1,4 +1,6 @@
+
 {% extends "dashbase.html" %}
+{% load static %}
 
 {% block title %}
     Home | Jhime Malika Secondary School
@@ -9,43 +11,57 @@
 <!-- ================= HERO SECTION ================= -->
 <section class="w-full bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950">
 
-    <div class="flex min-h-[600px] w-full items-center px-5 py-32 sm:px-8 md:px-12 lg:px-20 xl:px-28">
+    <div class="flex min-h-[600px] w-full items-center px-5 py-20 sm:px-8 md:px-12 lg:px-20 xl:px-28">
 
-        <div class="w-full max-w-4xl">
+        <div class="grid w-full max-w-7xl items-center gap-10 lg:grid-cols-2">
 
-            <h3 class="mb-5 text-md font-bold uppercase tracking-[0.25em] text-amber-500 sm:text-lg sm:tracking-[0.3em]">
-                Welcome to Jhime Malika Secondary School
-            </h3>
+            <!-- Hero Text -->
+            <div>
 
-            <h1 class="text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-                Inspiring Minds.
-                <span class="block text-amber-400">
-                    Building Futures.
-                </span>
-            </h1>
+                <h3 class="mb-5 text-md font-bold uppercase tracking-[0.25em] text-amber-500 sm:text-lg">
+                    Welcome to Jhime Malika Secondary School
+                </h3>
 
-            <p class="mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
-                We provide quality education in a safe, supportive,
-                and inspiring environment where every student can
-                discover their potential.
-            </p>
+                <h1 class="text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl">
+                    Inspiring Minds.
+                    <span class="block text-amber-400">
+                        Building Futures.
+                    </span>
+                </h1>
 
-            <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+                <p class="mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
+                    We provide quality education in a safe, supportive,
+                    and inspiring environment where every student can
+                    discover their potential.
+                </p>
 
-                <a
-                    href="{% url 'about' %}"
-                    class="inline-flex items-center justify-center rounded-lg bg-amber-400 px-7 py-3 font-bold text-slate-950 shadow-lg transition hover:bg-amber-300"
-                >
-                    Discover More
-                    <i class="fa-solid fa-arrow-right ml-2"></i>
-                </a>
+                <div class="mt-8 flex flex-col gap-4 sm:flex-row">
 
-                <a
-                    href="{% url 'contact' %}"
-                    class="inline-flex items-center justify-center rounded-lg border border-white px-7 py-3 font-bold text-white transition hover:bg-white hover:text-slate-950"
-                >
-                    Contact Us
-                </a>
+                    <a href="{% url 'about' %}"
+                       class="inline-flex items-center justify-center rounded-lg bg-amber-400 px-7 py-3 font-bold text-slate-950 shadow-lg transition hover:bg-amber-300">
+
+                        Discover More
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+
+                    </a>
+
+                    <a href="{% url 'contact' %}"
+                       class="inline-flex items-center justify-center rounded-lg border border-white px-7 py-3 font-bold text-white transition hover:bg-white hover:text-slate-950">
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- School Image -->
+            <div class="flex justify-center lg:justify-end">
+
+                <img src="{% static 'accounts/school.jpeg' %}"
+                     alt="Jhime Malika Secondary School"
+                     class="h-auto w-full max-w-xl rounded-2xl border border-white/10 object-cover shadow-2xl">
 
             </div>
 
@@ -55,14 +71,15 @@
 
 </section>
 
+
 <!-- ================= ABOUT SECTION ================= -->
-<section class="w-full bg-slate-600 py-16 sm:py-20">
+<section class="w-full bg-slate-100 py-16 sm:py-20">
 
     <div class="w-full px-5 sm:px-8 md:px-12 lg:px-20 xl:px-28">
 
         <div class="mx-auto max-w-4xl text-center">
 
-            <p class="mb-3 text-xl font-bold uppercase tracking-widest text-amber-500">
+            <p class="mb-3 text-xl font-bold uppercase tracking-widest text-amber-600">
                 About Our School
             </p>
 
@@ -70,7 +87,7 @@
                 A Place Where Every Student Can Shine
             </h2>
 
-            <p class="mx-auto mt-6 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+            <p class="mx-auto mt-6 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
                 Jhime Malika Secondary School is committed to providing
                 meaningful learning experiences that develop academic,
                 social, and personal skills.
@@ -81,7 +98,7 @@
         <div class="mt-12 grid gap-6 md:grid-cols-3">
 
             <!-- Quality Education -->
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
 
                 <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-100 text-2xl text-amber-600">
                     <i class="fa-solid fa-book-open"></i>
@@ -99,7 +116,7 @@
             </div>
 
             <!-- Experienced Teachers -->
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
 
                 <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-100 text-2xl text-amber-600">
                     <i class="fa-solid fa-chalkboard-user"></i>
@@ -117,7 +134,7 @@
             </div>
 
             <!-- Caring Community -->
-            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
 
                 <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-100 text-2xl text-amber-600">
                     <i class="fa-solid fa-users"></i>
@@ -151,7 +168,7 @@
             <!-- Text -->
             <div class="flex flex-col justify-center">
 
-                <p class="mb-3 text-sm font-bold uppercase tracking-widest text-amber-500">
+                <p class="mb-3 text-sm font-bold uppercase tracking-widest text-amber-600">
                     Why Choose Us
                 </p>
 
@@ -171,6 +188,7 @@
             <div class="grid gap-5 sm:grid-cols-2">
 
                 <div class="rounded-xl border border-slate-200 p-6 transition hover:border-amber-400 hover:shadow-lg">
+
                     <i class="fa-solid fa-lightbulb text-3xl text-amber-500"></i>
 
                     <h3 class="mt-4 text-xl font-bold text-slate-900">
@@ -180,9 +198,11 @@
                     <p class="mt-2 text-slate-600">
                         Encouraging curiosity and new ideas.
                     </p>
+
                 </div>
 
                 <div class="rounded-xl border border-slate-200 p-6 transition hover:border-amber-400 hover:shadow-lg">
+
                     <i class="fa-solid fa-heart text-3xl text-amber-500"></i>
 
                     <h3 class="mt-4 text-xl font-bold text-slate-900">
@@ -192,9 +212,11 @@
                     <p class="mt-2 text-slate-600">
                         Supporting every student's growth.
                     </p>
+
                 </div>
 
                 <div class="rounded-xl border border-slate-200 p-6 transition hover:border-amber-400 hover:shadow-lg">
+
                     <i class="fa-solid fa-people-group text-3xl text-amber-500"></i>
 
                     <h3 class="mt-4 text-xl font-bold text-slate-900">
@@ -204,9 +226,11 @@
                     <p class="mt-2 text-slate-600">
                         Building cooperation and respect.
                     </p>
+
                 </div>
 
                 <div class="rounded-xl border border-slate-200 p-6 transition hover:border-amber-400 hover:shadow-lg">
+
                     <i class="fa-solid fa-trophy text-3xl text-amber-500"></i>
 
                     <h3 class="mt-4 text-xl font-bold text-slate-900">
@@ -216,6 +240,7 @@
                     <p class="mt-2 text-slate-600">
                         Helping students achieve their goals.
                     </p>
+
                 </div>
 
             </div>
@@ -228,11 +253,12 @@
 
 
 <!-- ================= CALL TO ACTION ================= -->
-<section class="w-full bg-white-400 py-14 sm:py-16">
+<section class="w-full bg-amber-400 py-14 sm:py-16">
 
     <div class="flex w-full flex-col items-center justify-between gap-6 px-5 text-center sm:px-8 md:px-12 lg:flex-row lg:px-20 lg:text-left xl:px-28">
 
         <div>
+
             <h2 class="text-2xl font-extrabold text-slate-950 sm:text-3xl">
                 Give Your Child the Best Education
             </h2>
@@ -240,14 +266,15 @@
             <p class="mt-3 text-slate-800">
                 Join our school community and build a brighter future.
             </p>
+
         </div>
 
-        <a
-            href="{% url 'contact' %}"
-            class="inline-flex items-center rounded-lg bg-slate-900 px-7 py-3 font-bold text-white transition hover:bg-slate-800"
-        >
+        <a href="{% url 'contact' %}"
+           class="inline-flex items-center rounded-lg bg-slate-900 px-7 py-3 font-bold text-white transition hover:bg-slate-800">
+
             Contact Us
             <i class="fa-solid fa-arrow-right ml-2"></i>
+
         </a>
 
     </div>
